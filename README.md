@@ -1,24 +1,23 @@
-# Personal Profile Web Application (CSC584 Individual Assignment 1)
+# Student Profile Management System
 
-## Project Description
-This is a simple Java Web Application developed using HTML, CSS, Java Servlets, and JavaServer Pages (JSP). It collects personal profile information from a user via an HTML form, submits the data using an HTTP POST request to a Java Servlet, and displays the processed profile details cleanly on a JSP page.
+## Student Name
+Aina Sofea
 
-## Technologies Used
-- **Frontend:** HTML5, CSS3
-- **Backend:** Java Servlet (Java EE 7)
-- **View Layer:** JSP (JavaServer Pages)
-- **IDE:** NetBeans IDE 8.2
-- **Server:** GlassFish Server / Apache Tomcat
+## Student ID
+2024123456
 
-## Application Flow
-`index.html` (HTML Form) ➔ `ProfileServlet.java` (HTTP POST) ➔ `profile.jsp` (Output Display)
+## Brief Project Description
+A web application built with Java Servlets, JSP, and JavaBean (MVC) connected to an Apache Derby database (`StudentProfilesDB`) via JDBC `PreparedStatement` to manage student profile records[cite: 1, 2, 4, 7].
 
-## Instructions to Run the Project
-1. **Prerequisites:**
-   - Java Development Kit (JDK 8 or higher)
-   - NetBeans IDE 8.2
-   - GlassFish Server or Apache Tomcat configured in NetBeans
+## List of Implemented Features
+- Add a new student profile (`index.html`, `ProfileServlet`, `profile.jsp`)[cite: 1, 2, 7, 12]
+- View all student profiles (`viewProfiles.jsp`)[cite: 11, 13]
+- Search profiles by Student ID or Name[cite: 3]
+- Filter profiles by Programme or Hobbies[cite: 3, 11]
+- Edit and update student profile details
+- Delete student profile records[cite: 2, 11]
 
-2. **Clone or Download the Repository:**
-   ```bash
-   git clone [https://github.com/your-username/CSC584-Individual-Assignment-1.git](https://github.com/your-username/CSC584-Individual-Assignment-1.git)
+## Screenshots of the System
+![Student Profile Form](screenshots/index.png)
+![Saved Student Profile](screenshots/profile.png)
+![All Student Profiles](screenshots/view-profiles.png)
